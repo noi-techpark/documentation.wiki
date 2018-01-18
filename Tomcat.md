@@ -1,6 +1,6 @@
 # TLTR
 
-    apt instal tomcat8*
+    apt install tomcat8*
     service tomcat8 start
     firefox localhost:8080
 
