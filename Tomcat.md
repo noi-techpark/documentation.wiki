@@ -19,7 +19,7 @@ Logs can be found under `/var/log/tomcat8/catalina.out`.
 
 # User defined variables
 
-Put them into `/usr/share/tomcat8/bin/setenv.sh` like `export key=value`.
+Put them into `/usr/share/tomcat8/bin/setenv.sh` like `export key=value`, and restart the service.
 
 
     
