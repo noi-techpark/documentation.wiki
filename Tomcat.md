@@ -1,14 +1,20 @@
-# TLTR
-
-    apt install tomcat8*
-    service tomcat8 start
-    firefox localhost:8080
-
 # Installation on Linux
 
 Install the packages with `apt install tomcat8*`, and start the service as `service tomcat8 start`.
 Now you can check if it is running on `localhost:8080`
 
-Enable the manager webapp: Read [tomcat8 docs](https://tomcat.apache.org/tomcat-8.0-doc/manager-howto.html) for that.
+    apt install tomcat8*
+    service tomcat8 start
+    firefox localhost:8080
+
+# Manager webapp
+
+Enable the manager webapp: Read [tomcat8 docs](https://tomcat.apache.org/tomcat-8.0-doc/manager-howto.html) for that. You can deploy from there if you want.
+
+# Logs
+
+Logs can be found under `/var/log/tomcat8/catalina.out`.
+
+
     
 
