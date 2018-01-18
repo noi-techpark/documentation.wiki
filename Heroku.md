@@ -4,6 +4,8 @@ Create a new account on www.heroku.com, or visit your existing account under htt
 
 # Deployment
 
+Download and install the [heroku cli tool](https://devcenter.heroku.com/articles/heroku-cli).
+
 Install heroku plugins first: `heroku plugins:install heroku-cli-deploy`.
 
 Generate a new heroku app with `heroku apps:create <app-name>`, check its status with `heroku apps:info -a <app-name>`. The app-name is the prefix of your heroku url, for instance `https://shielded-everglades-65683.herokuapp.com` would give `shielded-everglades-65683` as a name.
