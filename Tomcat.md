@@ -17,6 +17,10 @@ Enable the manager webapp: Read [tomcat8 docs](https://tomcat.apache.org/tomcat-
 
 Logs can be found under `/var/log/tomcat8/catalina.out`.
 
+# User defined variables
+
+Put them into `/usr/share/tomcat8/bin/setenv.sh` like `export key=value`.
+
 
     
 
