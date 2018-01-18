@@ -1,12 +1,10 @@
-# Tomcat
-
-## TLTR
+# TLTR
 
     apt instal tomcat8*
     service tomcat8 start
     firefox localhost:8080
 
-## Installation on Linux
+# Installation on Linux
 
 Install the packages with `apt install tomcat8*`, and start the service as `service tomcat8 start`.
 Now you can check if it is running on `localhost:8080`
