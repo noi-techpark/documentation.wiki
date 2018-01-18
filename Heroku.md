@@ -21,5 +21,9 @@ User-defined variables can be set with `heroku config:set KEY=value`.
     heroku apps:info -a shielded-everglades-65683
     heroku war:deploy target/chatbot-0.0.1-SNAPSHOT.war --app shielded-everglades-65683
 
+# Debug
 
+Debug currently running apps with the following command executed within your local heroku app directory:
+
+    heroku logs --tail
 
