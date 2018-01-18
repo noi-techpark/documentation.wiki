@@ -9,7 +9,7 @@ Now you can check if it is running on `localhost:8080`
 
 # Manager webapp
 
-Enable the manager webapp: Read [tomcat8 docs](https://tomcat.apache.org/tomcat-8.0-doc/manager-howto.html) for that. You can deploy from there if you want.
+Enable the manager webapp: Read [tomcat8 docs](https://tomcat.apache.org/tomcat-8.0-doc/manager-howto.html) for that. You can deploy from there if you want. Go to the manager on localhost with http://localhost:8080/manager/html.
 
 # Logs
 
