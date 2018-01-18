@@ -1,6 +1,8 @@
 # Welcome to the doc-howto wiki!
 
-[[Tomcat|tomcat]]: Installation and Configuration
+[[Tomcat]]: Installation and Configuration
+
+[[Heroku]]: Hosting of webapps for testing purposes
 
 
 
