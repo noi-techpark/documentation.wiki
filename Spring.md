@@ -1,0 +1,3 @@
+# Traditional Deployment
+
+https://docs.spring.io/spring-boot/docs/current/reference/html/howto-traditional-deployment.html
