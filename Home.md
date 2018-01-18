@@ -1,6 +1,6 @@
 # Welcome to the doc-howto wiki!
 
-[[tomcat|Tomcat]]: Installation and Configuration
+[[Tomcat|tomcat]]: Installation and Configuration
 
 
 
