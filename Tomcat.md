@@ -1,6 +1,8 @@
-# Installation 
+# Installation and initial configuration
 
-_Tested on: Linux Mint 18.3 (based on Ubuntu 16.04)_
+## On Linux Mint 18.3
+
+### Install
 
 Install the packages with `apt install tomcat8*`, and start the service as `service tomcat8 start`.
 Now you can check if it is running on `localhost:8080`
@@ -9,19 +11,21 @@ Now you can check if it is running on `localhost:8080`
     service tomcat8 start
     firefox localhost:8080
 
+### Logs
+
+Logs can be found under `/var/log/tomcat8/catalina.out`.
+
+### User defined variables
+
+Put them into `/usr/share/tomcat8/bin/setenv.sh` like `export key=value`, and restart the service.
+
+
 # Manager webapp
 
 Enable the manager webapp: Read [tomcat8 docs](https://tomcat.apache.org/tomcat-8.0-doc/manager-howto.html) for that. You can deploy from there if you want. Go to the manager on localhost with http://localhost:8080/manager/html, or directly from commandline with
 
     curl http://localhost:8080/manager/text/deploy?path=/footoo&war=file:/path/to/foo
 
-# Logs
-
-Logs can be found under `/var/log/tomcat8/catalina.out`.
-
-# User defined variables
-
-Put them into `/usr/share/tomcat8/bin/setenv.sh` like `export key=value`, and restart the service.
 
 
     
