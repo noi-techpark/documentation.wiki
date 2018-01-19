@@ -1,4 +1,6 @@
-# Installation on Linux
+# Installation 
+
+_Tested on: Linux Mint 18.3 (based on Ubuntu 16.04)_
 
 Install the packages with `apt install tomcat8*`, and start the service as `service tomcat8 start`.
 Now you can check if it is running on `localhost:8080`
