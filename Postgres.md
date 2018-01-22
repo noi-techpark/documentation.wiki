@@ -20,4 +20,11 @@ Change the user password on database xxx for user yyy:
     sudo -u yyy bash
     psql xxx
     \password yyy
-    \q
+
+## PostgreSQL server service
+
+    service postgresql start
+    service postgresql stop
+    service postgresql restart
+    service postgresql reload
+    service postgresql status
