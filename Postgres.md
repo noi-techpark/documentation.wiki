@@ -1,4 +1,4 @@
-# Common use cases for Linux Mint / Ubuntu / Debian
+# For Linux Mint / Ubuntu / Debian
 _Should work on all versions of these Linux distributions._
 
 ## Create a new database
