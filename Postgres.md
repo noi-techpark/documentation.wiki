@@ -13,6 +13,8 @@ Assigned to any other user:
     createuser my_pguser
     createdb -O my_pguser new_database
 
+## User handling
+
 Change the user password on database xxx for user yyy:
 
     sudo -u yyy bash
