@@ -1,0 +1,21 @@
+# Common use cases for Linux Mint / Ubuntu / Debian
+_Should work on all versions of these Linux distributions._
+
+## Create a new database
+
+Assigned to the user `postgres`:
+
+    sudo -u postgres bash
+    createdb new_database
+
+Assigned to any other user:
+
+    createuser my_pguser
+    createdb -O my_pguser new_database
+
+Change the user password on database xxx for user yyy:
+
+    sudo -u yyy bash
+    psql xxx
+    \password yyy
+    \q
