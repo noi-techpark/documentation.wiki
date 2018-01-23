@@ -19,5 +19,7 @@ Just some links about SCRUM, user stories, etc.:
 
 [[Postgres|PostgreSQL-Cheat-Sheet]]: PG cheat sheet
 
+[[Cross-origin resource sharing|cors]]: Information on how to test and apply CORS
+
 
 
