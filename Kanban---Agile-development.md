@@ -1,6 +1,3 @@
-Kanban / Agile development
-=============================
-
 # Guideline
 
 - Everybody can put cards in the **backlog**. The card describes a user story, which is structured as follows:
