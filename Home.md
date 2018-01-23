@@ -1,12 +1,23 @@
 # Welcome to the doc-howto wiki!
 
+## Organizational
+
+Just some links about SCRUM, user stories, etc.:
+
+* [5 common mistakes we make writing user stories (EN)](https://www.scrumalliance.org/community/articles/2011/august/5-common-mistakes-we-make-writing-user-stories)
+* [Do not put technical user stories into the product backlog (DE)](http://www.ksimons.de/2011/05/technische-userstories-gehoren-nicht-ins-product-backlog/)
+* [User stories explained simple (DE)](http://www.ksimons.de/2015/03/user-stories-verstaendlich-erklaert/)
+* [Learn SCRUM in 15 minutes (EN)](https://www.slideshare.net/serge_rehem/scrum15-minutes/23-ContactSergeNormandoRehemsergerehemgmailcom_httpsergerehemgooglepagescom_httpsergerehemblogspotcom_httptwittercomsergerehem)
+
+## Technical
+
 [[Tomcat]]: Installation and Configuration
 
 [[Heroku]]: Hosting of webapps for testing purposes
 
 [[Spring]]: Information about the Spring framework, configuration, and tools
 
-[[Postgres]]: PG cheat sheet
+[[Postgres|PostgreSQL-Cheat-Sheet]]: PG cheat sheet
 
 
 
