@@ -2,6 +2,8 @@
 
 ## Organizational
 
+[[Kanban - Agile development| Kanban---Agile-development]] What we decide about our agile development with KANBAN
+
 Just some links about SCRUM, user stories, etc.:
 
 * [5 common mistakes we make writing user stories (EN)](https://www.scrumalliance.org/community/articles/2011/august/5-common-mistakes-we-make-writing-user-stories)
