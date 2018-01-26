@@ -12,6 +12,8 @@ Just some links about SCRUM, user stories, etc.:
 * [User stories short explanation](https://www.mountaingoatsoftware.com/agile/user-stories)
 * [How to Break a User Story into Tasks](http://www.softwareandi.com/2011/11/how-to-break-user-story-into-tasks.html?m=1)
 
+_NB: SCRUM people use product backlog and sprint backlog, which correspond to our backlog and to-do._
+
 ## Technical
 
 [[Tomcat]]: Installation and Configuration
