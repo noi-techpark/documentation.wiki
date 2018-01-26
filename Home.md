@@ -8,6 +8,9 @@ Just some links about SCRUM, user stories, etc.:
 * [Do not put technical user stories into the product backlog (DE)](http://www.ksimons.de/2011/05/technische-userstories-gehoren-nicht-ins-product-backlog/)
 * [User stories explained simple (DE)](http://www.ksimons.de/2015/03/user-stories-verstaendlich-erklaert/)
 * [Learn SCRUM in 15 minutes (EN)](https://www.slideshare.net/serge_rehem/scrum15-minutes/23-ContactSergeNormandoRehemsergerehemgmailcom_httpsergerehemgooglepagescom_httpsergerehemblogspotcom_httptwittercomsergerehem)
+* [Difference between a story and a task](https://www.mountaingoatsoftware.com/blog/the-difference-between-a-story-and-a-task)
+* [User stories short explanation](https://www.mountaingoatsoftware.com/agile/user-stories)
+* [How to Break a User Story into Tasks](http://www.softwareandi.com/2011/11/how-to-break-user-story-into-tasks.html?m=1)
 
 ## Technical
 
