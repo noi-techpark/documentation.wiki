@@ -20,15 +20,26 @@ Logs can be found under `/var/log/tomcat8/catalina.out`.
 Put them into `/usr/share/tomcat8/bin/setenv.sh` like `export key=value`, and restart the service.
 
 
-# Manager webapp
+# Manager webapp/CLI
 
-Enable the manager webapp: Read [tomcat8 docs](https://tomcat.apache.org/tomcat-8.0-doc/manager-howto.html) for that. You can deploy from there if you want. Go to the manager on localhost with http://localhost:8080/manager/html, or directly from commandline with
+Enable the manager webapp or CLI: Read [tomcat8 docs](https://tomcat.apache.org/tomcat-8.0-doc/manager-howto.html). 
 
-    curl http://localhost:8080/manager/text/deploy?path=/footoo&war=file:/path/to/foo
+## Deployment
 
-# Maven Deployment of WAR files
+### From the manager web-application
 
-Enable the manager scripting interface: Read [tomcat8 docs](https://tomcat.apache.org/tomcat-8.0-doc/manager-howto.html), and then see [how to deploy a maven-based war-file to tomcat](https://www.mkyong.com/maven/how-to-deploy-maven-based-war-file-to-tomcat/).
+Go to the manager, i.e., http://localhost:8080/manager/html.
+
+
+### With curl
+
+```
+curl -T abc.war http://user:pass@localhost:8080/manager/text/deploy?path=/abc&update=true
+```
+
+### With Maven
+
+See [how to deploy a maven-based war-file to tomcat](https://www.mkyong.com/maven/how-to-deploy-maven-based-war-file-to-tomcat/).
 
 
 
