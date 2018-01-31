@@ -26,6 +26,10 @@ Enable the manager webapp: Read [tomcat8 docs](https://tomcat.apache.org/tomcat-
 
     curl http://localhost:8080/manager/text/deploy?path=/footoo&war=file:/path/to/foo
 
+# Manager CLI
+
+Enable the manager scripting interface via https://www.mkyong.com/maven/how-to-deploy-maven-based-war-file-to-tomcat/
+
 
 
     
