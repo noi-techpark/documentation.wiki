@@ -34,7 +34,7 @@ Go to the manager, i.e., http://localhost:8080/manager/html.
 ### With curl
 
 ```
-curl -T abc.war http://user:pass@localhost:8080/manager/text/deploy?path=/abc&update=true
+curl -T path-to-your-war/abc.war -u user:pass "http://localhost:8080/manager/text/deploy?path=/abc&update=true"
 ```
 
 ### With Maven
