@@ -48,3 +48,9 @@ _NB: This is just a collection of ideas about our definition of done, and other 
 - CI
 - Security
 - development and master branch
+
+
+## For Testers
+- try to reproduce and test without the help of the original author
+- if possible, the product is well documented or at-best self-explanatory
+- if not, we should improve documentation
