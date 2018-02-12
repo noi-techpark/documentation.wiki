@@ -36,6 +36,16 @@ _NB: This is just a collection of ideas about our definition of done, and other 
 
 ## For developers
 
+### Transition from `In Progress` to `Testing`
+- inform wanted testers on the user story's comments
+- describe how to test (if more stakeholder involved, describe what acceptance test is for whom?)
+- check your acceptance tests (bullet-list in your comments defined by the developer and the product owner, or other involved people)
+
+Example of Acceptance Tests:
+- [ ] Unit tests updated, must run with the new code <-- for developers
+- [ ] The webpage should show a red button if you click on the blue one <-- for other testers
+- ...
+
 ### Code comments
 - Write them for complex parts only
 - Write what + why, not how
