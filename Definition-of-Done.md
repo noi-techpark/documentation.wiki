@@ -44,7 +44,7 @@ _NB: This is just a collection of ideas about our definition of done, and other 
 Example of Acceptance Tests:
 - [ ] Unit tests updated, must run with the new code <-- for developers
 - [ ] The webpage should show a red button if you click on the blue one <-- for other testers
-- ...
+- [ ] ...
 
 ### Code comments
 - Write them for complex parts only
@@ -61,6 +61,7 @@ Example of Acceptance Tests:
 
 
 ## For Testers
+- try to test as early as possible if you see something in `Testing`, not later than Thursday, re-test on Friday
 - try to reproduce and test without the help of the original author
 - if possible, the product is well documented or at-best self-explanatory
 - if not, we should improve documentation
