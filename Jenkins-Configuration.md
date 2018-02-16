@@ -4,6 +4,7 @@
   - Install plugins for Git, GitHub, GitHub Branch Source Plugin, and the GitHub Pull Request Builder
   - Global credentials: set secret with id `GITHUB_API_TOKEN` and the token code as value for a global scope
 - On Github: 
+  - Generate a GitHub API token under developer settings
   - For each project go to Settings and enable the Jenkins web hook (Jenkins GitHub Plugin) under `https://<your-jenkins-server>/github-webhook/`. Enable it with `Active`.
 
 
