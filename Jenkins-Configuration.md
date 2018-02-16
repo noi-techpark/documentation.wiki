@@ -1,0 +1,16 @@
+# Configuration for GitHub projects
+
+- On Jenkins: Install plugins for Git, GitHub, GitHub Branch Source Plugin, and the GitHub Pull Request Builder
+- On Github: For each project go to Settings and enable the Jenkins web hook under `https://<your-jenkins-server>/github-webhook/`. Enable it with `Active`.
+
+
+
+# fast notes and brainstorming 
+1) Global user: Jenkins / Credentials / general idm-jenkins (=github username), password=access-token
+2) Project / Multibranch pipeline 
+	a) Github branch / choose credentials / owner idm-suedtirol (=github organization) / repository 
+3) Github / Settings / Protect master branch / add checks 
+	a) pr... / check Pull requests
+	b) branch / check branches
+	
+	Use https://github... address for all projects
