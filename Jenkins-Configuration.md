@@ -14,20 +14,9 @@
     - Protect branches that should accept commits only if tests pass 
 
 
-# Simple Project / Pipeline
-- Create a new project under Jenkins
+# New Projects 
+- Jenkins: use `Pipeline` for simple projects, and `Multibranch Pipeline` for complex ones.
   - Credentials: idm-jenkins, owner: idm-suedtirol, repository: liegenschaften... 
   - by Jenkinsfile: give the scriptpath (=path on git)
-
-# Complex Project / Multibranch Pipeline
-
-
-# fast notes and brainstorming 
-1) Global user: Jenkins / Credentials / general idm-jenkins (=github username), password=access-token
-2) Project / Multibranch pipeline 
-	a) Github branch / choose credentials / owner idm-suedtirol (=github organization) / repository 
-3) Github / Settings / Protect master branch / add checks 
-	a) pr... / check Pull requests
-	b) branch / check branches
 	
-	Use https://github... address for all projects
+_NB: Use `https://github...` address for all projects, so that you can use username + password for authentication._
