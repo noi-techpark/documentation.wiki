@@ -29,5 +29,7 @@ _NB: SCRUM people use product backlog and sprint backlog, which correspond to ou
 
 [[Cross-origin resource sharing|cors]]: Information on how to test and apply CORS
 
+[[Jenkins Configuration]]: How to configure Jenkins with GitHub, maven, Elastic Beanstalk, etc.
+
 
 
