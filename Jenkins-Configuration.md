@@ -8,8 +8,18 @@
       ex., id=`jenkins-github-access-token`, username=_idm-jenkins_ (that is, the github username), password=_github-api-access-token_
 - On Github: 
   - Generate a GitHub API token under developer settings
-  - For each project go to Settings and enable the Jenkins web hook (Jenkins GitHub Plugin) under `https://<your-jenkins-server>/github-webhook/`. Enable it with `Active`.
+  - For each project go to Settings and...
+    - enable the Jenkins web hook (Jenkins GitHub Plugin) under `https://<your-jenkins-server>/github-webhook/`
+    - Enable it with `Active`
+    - Protect branches that should accept commits only if tests pass 
 
+
+# Simple Project / Pipeline
+- Create a new project under Jenkins
+  - Credentials: idm-jenkins, owner: idm-suedtirol, repository: liegenschaften... 
+  - by Jenkinsfile: give the scriptpath (=path on git)
+
+# Complex Project / Multibranch Pipeline
 
 
 # fast notes and brainstorming 
