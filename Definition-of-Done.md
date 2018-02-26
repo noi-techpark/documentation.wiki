@@ -11,11 +11,25 @@ _NB: This is just a collection of ideas about our definition of done, and other 
 3. Developers (DV) put US into the "Sprint To Do" column 
    - DV Optional: create additional Tasks associated to USs 
    - DV Move tasks along the Kanban and the US at last
-4. In progress means that DV (one or more) work on a single US or Task
-   - Additional work (optional if accepted): 
+4. "In progress" means that DV (one or more) work on a single US or Task
+   - Meeting with PO to clarify tasks (add tasks or details to tasks created in point 3)
+   - Additional work (optional or minimal, if acceptable): 
      - write tests
      - continuous delivery
      - documentation (see below)
+5. Transition from "In Progress" to "Testing"
+   - Create or check Acceptance Tests as a bullet list (written by PO and DV)
+   - Inform wanted testers on the user story's comments
+   - Describe how to test (if more stakeholder involved, describe which acceptance test is for whom?)
+   - If documentation, unit tests, or other things have been skipped by contract, write that down
+   - DV deploys the product on the test-server
+6. Testing
+   - DV tests code, comments, technical documentation
+   - PO tests documentation, black-box, accepts product (normally not, but we are too few DV)
+7. Done
+   - if tests OK, PO accepts, product running on test-servers
+   - DV deploys in in production (??)
+
 
 ## Documentation
 
