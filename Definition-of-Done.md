@@ -2,7 +2,7 @@ _NB: This is just a collection of ideas about our definition of done, and other 
 
 # Path of a Workload
 
-1. The product owner (PO) creates a User Story (US), and puts it into the Geobank Backlog
+1. The product owner (PO) or developer (DV) creates a User Story (US) and puts it into the Geobank Backlog
    - PO: Short description in the form `As a ___ I want to ___ because ___`
    - PO: US with high priority must be more detailed and split into workloads doable in one sprint
      - if the split is not clear, ask developers and define splits before the team meeting
