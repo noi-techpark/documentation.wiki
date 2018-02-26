@@ -1,15 +1,21 @@
 _NB: This is just a collection of ideas about our definition of done, and other general workflows, that are also part of the definition, because the should be checked as well... Please update as you prefer!_
 
-# Shortcut
-- Check Acceptance Tests of the User Story itself (Should be defined already, put by the developer or product owner during the sprint)
-- Documentation 
-  - present? 
-  - understandable? (Do I need to ask developers for help, or is it possible to do everything from documentation alone?) 
-  - Any dead links while testing (if time)
-- User story: closed? Ready to release? 
-- Developer specific 
-  - Unit tests present, and running successfully?
-  - Code comments 
+# Path of a Workload
+
+1. The product owner (PO) creates a User Story (US) or Task(???), and puts it into the Geobank Backlog
+   - PO: Short description in the form `As a ___ I want to ___ because ___`
+   - PO: US with high priority must be more detailed and split into workloads doable in one sprint
+     - if the split is not clear, ask developers and define splits before the team meeting
+     - Details: Acceptance tests written by the product owner
+2. Backlog must be sorted according to priorities (highest on top)
+3. Developers (DV) put US into the "Sprint To Do" column 
+   - DV Optional: create additional Tasks associated to USs 
+   - DV Move tasks along the Kanban and the US at last
+4. In progress means that DV (one or more) work on a single US or Task
+   - Additional work (optional if accepted): 
+     - write tests
+     - continuous delivery
+     - documentation (see below)
 
 ## Documentation
 
@@ -39,7 +45,10 @@ _NB: This is just a collection of ideas about our definition of done, and other 
 ### Transition from `In Progress` to `Testing`
 - inform wanted testers on the user story's comments
 - describe how to test (if more stakeholder involved, describe what acceptance test is for whom?)
-- check your acceptance tests (bullet-list in your comments defined by the developer and the product owner, or other involved people)
+- check acceptance tests (bullet-list in your comments defined by the developer and the product owner, or other involved people)
+
+- Check Acceptance Tests of the User Story itself (Should be defined already, put by the developer or product owner during the sprint)
+
 
 Example of Acceptance Tests:
 - [ ] Unit tests updated, must run with the new code <-- for developers
