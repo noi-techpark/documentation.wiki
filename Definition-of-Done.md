@@ -26,9 +26,11 @@ _NB: This is just a collection of ideas about our definition of done, and other 
 6. Testing
    - DV tests code, comments, technical documentation
    - PO tests documentation, black-box, accepts product (normally not, but we are too few DV)
-7. Done
+7. Done 4 Sprint
    - if tests OK, PO accepts, product running on test-servers
-   - DV deploys in in production (??)
+   - move to Done 4 Production
+8. Done 4 Production
+   - DV deploys it to production server
 
 
 ## Documentation
