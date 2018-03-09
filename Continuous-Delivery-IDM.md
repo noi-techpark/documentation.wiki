@@ -10,14 +10,14 @@ Configuration for new projects
 ------------------------------
 
 ### On Jenkins
-  - Create a new folder for your project (`New Item` > `Folder`)
-    - Give it a full-qualified name, similar to package names. For instance, a website project for `idm-suedtirol.com` should be called `com.idm-suedtirol.website`
-  - Inside the folder create 3 new items:
-    - A multibranch pipeline for continuous integration (name must be `<this-projects's-name>-CI`)
-      - Add source > GitHub: credentials = `idm-jenkins` and owner = `idm-suedtirol`
-      - Buid configuration: mode = `by Jenkinsfile` and script path = `Jenkinsfile-CI` (path and file name on repo)
-    - A pipeline for archiving or/and deploying on your test-server
-    - A pipeline for archiving or/and deploying on your production-server
+Create a new folder for your project with `New Item > Folder`. Give it a full-qualified name, similar to package names. For instance, a website project for `idm-suedtirol.com` should be called `com.idm-suedtirol.website`.
+
+Inside the folder create 3 new items:
+- A multibranch pipeline for continuous integration (name must be `<this-projects's-name>-CI`)
+  - Add source > GitHub: credentials = `idm-jenkins` and owner = `idm-suedtirol`
+  - Buid configuration: mode = `by Jenkinsfile` and script path = `Jenkinsfile-CI` (path and file name on repo)
+- A pipeline for archiving or/and deploying on your test-server
+- A pipeline for archiving or/and deploying on your production-server
    
 In general use `Pipeline` for simple projects, and `Multibranch Pipeline` for complex ones.
 
@@ -25,12 +25,12 @@ In general use `Pipeline` for simple projects, and `Multibranch Pipeline` for co
 You obviously have the freedom to adapt and optimize your pipelines but please do not forget to document your changes, so that other devs have a chance to understand what you did and why.
 
 ### On Github: 
-  - Go to `Settings` and `Integrations & servies`:
+  - Go to `Settings > Integrations & services`:
     - Add service `Jenkins (GitHub Plugin)` 
     - Jenkins hook url is `https://jenkins.testingmachine.eu/github-webhook/`
     - Enable it with `Active` and `Update service`
   - Go to `Branches`:
-    - Protect branches that should accept commits only if tests pass 
+    - Protect branches that should accept commits only if tests pass, mostly just `master`
 
 
 ### Nightly Builds on our Test Server
