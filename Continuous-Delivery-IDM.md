@@ -10,11 +10,12 @@ Configuration for new projects
 ------------------------------
 
 ### On Jenkins
-  - create a new folder for your project, name it by the project package, like if your website would be called `idm-suedtirol.com`, call it `com.idm-suedtirol.website`
-  - inside the folder create 3 new items:
-    - a multibranch pipeline for continuous integration
-    - a pipeline for archiving or/and deploying on your test-server
-    - a pipeline for archiving or/and deploying on your production-server
+  - Create a new folder for your project
+    Give it a full-qualified name, similar to package names. For instance, a website project for `idm-suedtirol.com` should be called `com.idm-suedtirol.website`
+  - Inside the folder create 3 new items:
+    - A multibranch pipeline for continuous integration
+    - A pipeline for archiving or/and deploying on your test-server
+    - A pipeline for archiving or/and deploying on your production-server
 
 You obviously have the freedom to adapt and optimize your pipelines but please do not forget to document your changes, so that other devs have a chance to understand what you did and why.
 
