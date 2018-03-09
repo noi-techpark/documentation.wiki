@@ -1,5 +1,7 @@
-AWS
-===
+Amazon Web Services
+===================
+
+_This is just a getting-started guide to use AWS for our projects._
 
 
 
@@ -7,8 +9,8 @@ Types of instances
 ------------------
 
 For example:
-- t2 with reduced CPU cycles on demand
-- m4 one CPU full access (costs more)
+- `t2` with reduced CPU cycles on demand
+- `m4` one CPU full access (costs more)
 
 
 Elastic Beanstalk
@@ -42,11 +44,14 @@ Volumes/disks are fixed and can be changed from one instances to another
 see -> Elastic Block Store / Volumes: Detach/attach volume
 
 Problems:
-- No linux images from marketplace allowed to change volumes
+- No linux images from marketplace allowed to change volumes (except you create an AMI / Amazon Machine Image out of
+  your marketplace image / use HAV or HVM virtualization type / rest default **)
 - If mounted through UUID, the old and new volume have the same UUID (for recovery), use /dev for one and UUID for the
   other
 - Check volumes if not attached, cost but are not used
 
+** Now we can launch it by creating an instance out of the AMI
+Eventually change associate/disassociate Elastic IPs if you wanna switch from an old instance to a new one
 
 Automated chronjobs for backups
 -------------------------------
@@ -57,4 +62,8 @@ Automated chronjobs for backups
 
 Recovery of Virtual Machines
 ----------------------------
+
+- Create snapshot with cloudwatch
+- Create an AMI from the snapshot
+- New instance out of that AMI
 
