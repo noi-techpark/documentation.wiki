@@ -48,6 +48,13 @@ Problems:
 - Check volumes if not attached, cost but are not used
 
 
+Automated chronjobs for backups
+-------------------------------
+
+- See Cloudwatch / Rules inside the AWS console webapp
+- Usually through AWS lambda, but also predefined jobs exist.
+
+
 Recovery of Virtual Machines
 ----------------------------
 
