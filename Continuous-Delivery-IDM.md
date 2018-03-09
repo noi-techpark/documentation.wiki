@@ -10,8 +10,8 @@ Configuration for new projects
 ------------------------------
 
 ### On Jenkins
-  - Create a new folder for your project
-    Give it a full-qualified name, similar to package names. For instance, a website project for `idm-suedtirol.com` should be called `com.idm-suedtirol.website`
+  - Create a new folder for your project (`New Item` > `Folder`)
+    - Give it a full-qualified name, similar to package names. For instance, a website project for `idm-suedtirol.com` should be called `com.idm-suedtirol.website`
   - Inside the folder create 3 new items:
     - A multibranch pipeline for continuous integration
     - A pipeline for archiving or/and deploying on your test-server
