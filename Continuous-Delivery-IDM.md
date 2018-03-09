@@ -1,5 +1,5 @@
-AWS and Jenkins
-===============
+Introduction
+============
 
 To have a common way to handle our git repositories with continuous integration in Jenkins we created this user-guide.
 Enjoy! :wink:
@@ -7,9 +7,10 @@ Enjoy! :wink:
 
 
 Configuration for new projects
-------------------------------
+==============================
 
-### On Jenkins
+On Jenkins
+----------
 Create a new folder for your project with `New Item > Folder`. Give it a full-qualified name, similar to package names. For instance, a website project for `idm-suedtirol.com` should be called `com.idm-suedtirol.website`.
 
 Inside the folder create 3 new items:
@@ -24,7 +25,8 @@ In general use `Pipeline` for simple projects, and `Multibranch Pipeline` for co
 
 You obviously have the freedom to adapt and optimize your pipelines but please do not forget to document your changes, so that other devs have a chance to understand what you did and why.
 
-### On Github: 
+On Github
+---------
   - Go to `Settings > Integrations & services`:
     - Add service `Jenkins (GitHub Plugin)` 
     - Jenkins hook url is `https://jenkins.testingmachine.eu/github-webhook/`
@@ -33,7 +35,8 @@ You obviously have the freedom to adapt and optimize your pipelines but please d
     - Protect branches that should accept commits only if tests pass, mostly just `master`
 
 
-### Nightly Builds on our Test Server
+Nightly Builds on our Test Server
+---------------------------------
 
 Go to [Jenkins > Server Deployment > Test Server Nightly Builds > Configure > Pipeline](https://jenkins.testingmachine.eu/job/Server%20Deployment/job/Test%20Server%20Nightly%20Builds/configure) 
 
@@ -48,11 +51,12 @@ Do not forget to put `propagate: false` to prevent the entire job to fail if you
 
 
 Configure Jenkins, Github and AWS
----------------------------------
+=================================
 
 **NB**: We need these steps solely for a first-time setup. Ignore this section, if you want to add a new project, or create a new pipeline.
 
-### Jenkins setup
+Jenkins setup
+-------------
   - Install plugins from Jenkins web: Git, GitHub, GitHub Branch Source Plugin, and the GitHub Pull Request Builder
   - Global credentials: set secret with id `GITHUB_API_TOKEN` and the token code as value for a global scope
   - Generate a global `jenkins-github` user to report back to GitHub and to retrieve source code
@@ -60,8 +64,8 @@ Configure Jenkins, Github and AWS
       ex., id=`jenkins-github-access-token`, username=`_idm-jenkins_` (that is, the github username), 
 password=`_github-api-access-token_`
 
-
-### On Github: 
+On Github
+---------
   - Generate a GitHub API token under developer settings
 	
 _NB: Use `https://github...` address for all projects, so that you can use username + password for authentication._
