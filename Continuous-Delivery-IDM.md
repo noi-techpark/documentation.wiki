@@ -2,10 +2,35 @@ AWS and Jenkins
 ===============
 
 To have a common way to handle our git repositories with continuous integration in Jenkins we created this user-guide.
-
 Enjoy! :wink:
 
 
+
+Configuration for new projects
+------------------------------
+
+### On Jenkins
+  - create a new folder for your project, name it by the project package, like if your website would be called `idm-suedtirol.com`, call it `com.idm-suedtirol.website`
+  - inside the folder create 3 new items:
+    - a multibranch pipeline for continuous integration
+    - a pipeline for archiving or/and deploying on your test-server
+    - a pipeline for archiving or/and deploying on your production-server
+
+You obviously have the freedom to adapt and optimize your pipelines but please do not forget to document your changes, so that other devs have a chance to understand what you did and why.
+
+### On Github: 
+  - Go to `Settings` and `Integrations & servies`:
+    - Add service `Jenkins (GitHub Plugin)` 
+    - Jenkins hook url is `https://jenkins.testingmachine.eu/github-webhook/`
+    - Enable it with `Active` and `Update service`
+  - Go to `Branches`:
+    - Protect branches that should accept commits only if tests pass 
+
+
+## New Projects 
+- Jenkins: use `Pipeline` for simple projects, and `Multibranch Pipeline` for complex ones.
+  - Credentials: idm-jenkins, owner: idm-suedtirol, repository: liegenschaften... 
+  - by Jenkinsfile: give the scriptpath (=path on git)
 
 
 Configure Jenkins, Github and AWS
@@ -21,27 +46,8 @@ Configure Jenkins, Github and AWS
       ex., id=`jenkins-github-access-token`, username=`_idm-jenkins_` (that is, the github username), 
 password=`_github-api-access-token_`
 
-### Configuration for GitHub projects
 
-### On Jenkins
-  - create a new folder for your project, name it by the projectpackage, like if your website would be called idm-suedtirol.com, call it com.idm-suedtirol.website
-  - in the folder create 3 new items:
-    - a multi branch pipeline for continuous integration
-    - a pipeline for archiving or/and deploying on your test-server
-    - a pipeline for archiving or/and deploying on your production-server
-
-You obviously have the freedom to adapt and optimize your pipelines but please do not forget to document your changes, so that other devs have a chance to understand what you did and why.
 ### On Github: 
   - Generate a GitHub API token under developer settings
-  - For each project go to Settings and...
-    - enable the Jenkins web hook (Jenkins GitHub Plugin) under `https://<your-jenkins-server>/github-webhook/`
-    - Enable it with `Active`
-    - Protect branches that should accept commits only if tests pass 
-
-
-## New Projects 
-- Jenkins: use `Pipeline` for simple projects, and `Multibranch Pipeline` for complex ones.
-  - Credentials: idm-jenkins, owner: idm-suedtirol, repository: liegenschaften... 
-  - by Jenkinsfile: give the scriptpath (=path on git)
 	
 _NB: Use `https://github...` address for all projects, so that you can use username + password for authentication._
