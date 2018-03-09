@@ -13,7 +13,7 @@ Configuration for new projects
 Create a new folder for your project with `New Item > Folder`. Give it a full-qualified name, similar to package names. For instance, a website project for `idm-suedtirol.com` should be called `com.idm-suedtirol.website`.
 
 Inside the folder create 3 new items:
-- A multibranch pipeline for continuous integration (name must be `<this-projects's-name>-CI`)
+- A multibranch pipeline for continuous integration (name must be `<your-project>-CI`)
   - Add source > GitHub: credentials = `idm-jenkins` and owner = `idm-suedtirol`
   - Buid configuration: mode = `by Jenkinsfile` and script path = `Jenkinsfile-CI` (path and file name on repo)
 - A pipeline for archiving or/and deploying on your test-server
