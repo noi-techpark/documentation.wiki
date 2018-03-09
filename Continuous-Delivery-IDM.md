@@ -16,6 +16,12 @@ Configuration for new projects
     - A multibranch pipeline for continuous integration
     - A pipeline for archiving or/and deploying on your test-server
     - A pipeline for archiving or/and deploying on your production-server
+   
+In general use `Pipeline` for simple projects, and `Multibranch Pipeline` for complex ones.
+
+  - Credentials: idm-jenkins, owner: idm-suedtirol, repository: liegenschaften... 
+  - by Jenkinsfile: give the scriptpath (=path on git)
+
 
 You obviously have the freedom to adapt and optimize your pipelines but please do not forget to document your changes, so that other devs have a chance to understand what you did and why.
 
@@ -28,10 +34,7 @@ You obviously have the freedom to adapt and optimize your pipelines but please d
     - Protect branches that should accept commits only if tests pass 
 
 
-## New Projects 
-- Jenkins: use `Pipeline` for simple projects, and `Multibranch Pipeline` for complex ones.
-  - Credentials: idm-jenkins, owner: idm-suedtirol, repository: liegenschaften... 
-  - by Jenkinsfile: give the scriptpath (=path on git)
+### Nightly Builds on our Test Server
 
 
 Configure Jenkins, Github and AWS
