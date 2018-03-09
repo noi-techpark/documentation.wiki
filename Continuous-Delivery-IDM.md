@@ -33,6 +33,22 @@ On Github
     - Enable it with `Active` and `Update service`
   - Go to `Branches`:
     - Protect branches that should accept commits only if tests pass, mostly just `master`
+ 
+Within your repository, create a `Jenkinsfile-CI`, which will be executed every time a new commit gets added to a branch. It also reports back to GitHub to show if integration succeeded. 
+
+Example: Simple maven test script without additional configuration steps
+```
+pipeline {
+    agent any
+    stages {
+        stage('Test') {
+            steps {
+               sh 'mvn test'
+            }
+        }
+    }
+}
+``` 
 
 
 Nightly Builds on our Test Server
