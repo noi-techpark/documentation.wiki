@@ -34,6 +34,10 @@ You obviously have the freedom to adapt and optimize your pipelines but please d
 
 
 ### Nightly Builds on our Test Server
+- Go to your project's test server archive or deployment project and copy the job name to your clipboard
+- Go to `Jenkins > Server Deployment > Test Server Nightly Builds > [Configure](https://jenkins.testingmachine.eu/job/Server%20Deployment/job/Test%20Server%20Nightly%20Builds/configure) > Pipeline` 
+- Insert a section under stage build with your step definition, for instance `todaynoidisplay: { build job: 'it.bz.noi.today/today-testserver-archive', propagate: false
+}`. Do not forget to put `propagate: false` to prevent the entire job to fail if your step fails.
 
 
 Configure Jenkins, Github and AWS
