@@ -1,6 +1,3 @@
-SFTP-server setup on ec2-instance
-================================
-
 To easily setup sftp with an ec2-instance (Amazon linux in my case),
 check that Openssh is installed and do the following steps
 
