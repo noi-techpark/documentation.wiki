@@ -1,8 +1,10 @@
 SSH
 ===
 
-Create a new `known_hosts` file out of a private or public key
---------------------------------------------------------------
+Create a new `known_hosts` file 
+-------------------------------
+
+...out of a private or public key
 
 - Get public key from private key: `ssh-keygen -yf id_rsa_sftp > my-public-key`
 - Or, use the public key directly if it exists, for example `my-public-key`
