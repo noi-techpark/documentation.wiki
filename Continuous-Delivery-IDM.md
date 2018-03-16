@@ -66,13 +66,15 @@ todaynoidisplay: {
 Do not forget to put `propagate: false` to prevent the entire job to fail if your step fails.
 
 
-Configure Jenkins, Github and AWS
-=================================
+Configure Jenkins
+=================
 
 **NB**: We need these steps solely for a first-time setup. Ignore this section, if you want to add a new project, or create a new pipeline.
 
-Jenkins setup
+
+General setup
 -------------
+
   - Install plugins from Jenkins web: Git, GitHub, GitHub Branch Source Plugin, and the GitHub Pull Request Builder
   - Global credentials: set secret with id `GITHUB_API_TOKEN` and the token code as value for a global scope
   - Generate a global `jenkins-github` user to report back to GitHub and to retrieve source code
@@ -80,8 +82,32 @@ Jenkins setup
       ex., id=`jenkins-github-access-token`, username=`_idm-jenkins_` (that is, the github username), 
 password=`_github-api-access-token_`
 
-On Github
----------
+_NB: Use `https://github...` address for all projects, so that you can use username + password for authentication._
+
+
+Email notification 
+------------------
+Since it is not possible to retrieve the admin email address easily from within a pipeline script, I took a workaround via credentials. We need to update it every time we choose a new email-address, which should be pretty never.... Little hack, but otherwise we need to search for some more complex solutions or third-party plugins.
+
+Use as:
+```
+environment {
+        MAIL = credentials('JENKINS_ADMIN_EMAIL')
+}
+```
+...and then:
+```
+mail to: "${MAIL}", 
+                subject: "Jenkins: Job '${JOB_NAME}' with build number ${BUILD_NUMBER} is unstable", 
+                body: "blabla"
+```
+
+
+
+Configure Github
+================
+
+**NB**: We need these steps solely for a first-time setup. Ignore this section, if you want to add a new project, or create a new pipeline.
+
   - Generate a GitHub API token under developer settings
 	
-_NB: Use `https://github...` address for all projects, so that you can use username + password for authentication._
