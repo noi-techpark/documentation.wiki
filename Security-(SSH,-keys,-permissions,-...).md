@@ -19,3 +19,14 @@ Change private key's pass phrase
 --------------------------------
 
 `ssh-keygen -pf ~/.ssh/id_dsa`
+
+
+Error: ssh remote host identification has changed
+-------------------------------------------------
+
+The problem is that you've previously accepted an SSH connection to a remote computer and that remote computer's digital fingerprint or SHA256 hash key has changed since you last connected. Thus when you try to SSH again, you get an error. Why? Because you're using the same remote computer address as before but the remote computer is responding with a different fingerprint. Therefore, it's possible that someone is spoofing the computer you previously connected to. This is a security issue.
+
+If you're 100% sure that the remote computer isn't compromised, hacked, being spoofed, etc then all you need to do is delete the entry in your known_hosts file for the remote computer. That will solve the issue as there will no longer be a mismatch with SHA256 fingerprint IDs when connecting.
+
+Solution: Delete the corresponding known host's entry.
+`ssh-keygen -R your-remote-host` and let it be added with a new SSH login.
