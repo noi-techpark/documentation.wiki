@@ -28,5 +28,7 @@ The problem is that you've previously accepted an SSH connection to a remote com
 
 If you're 100% sure that the remote computer isn't compromised, hacked, being spoofed, etc then all you need to do is delete the entry in your known_hosts file for the remote computer. That will solve the issue as there will no longer be a mismatch with SHA256 fingerprint IDs when connecting.
 
-Solution: Delete the corresponding known host's entry.
-`ssh-keygen -R your-remote-host` and let it be added with a new SSH login.
+**Solution**: Delete the corresponding known host's entry.
+
+`ssh-keygen -R your-remote-host` and let it be added with a new SSH or SFTP login.
+Then copy the new `known_hosts` after deleting other hosts from it, to Jenkins and inject it from a pipeline script. This must be done for each server separately, that is, you need one host file credential for each server.
