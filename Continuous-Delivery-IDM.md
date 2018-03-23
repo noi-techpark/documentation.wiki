@@ -54,16 +54,20 @@ pipeline {
 Nightly Builds on our Test Server
 ---------------------------------
 
-Go to [Jenkins > Server Deployment > Test Server Nightly Builds > Configure > Pipeline](https://jenkins.testingmachine.eu/job/Server%20Deployment/job/Test%20Server%20Nightly%20Builds/configure) 
+How can I add projects to our nightly builds system?
+> Go to your project folder in Jenkins and click the `+` sign above your jobs-list near `All`. 
+> Then add a new `List View` called `Nightly Builds` (if not already present). 
+> Enable all `Jobs` inside that view, that you want to have build during night.
 
-Insert a section under stage build with your step definition, for instance 
-```
-todaynoidisplay: { 
-    build job: 'it.bz.noi.today/today-testserver-archive', propagate: false
-}
-```
+> NB: Make sure, that you choose build-able jobs, that is no folders or other abstract types. If you want to build
+>     jobs of a folder, go there and create a new `List View` as explained above.
 
-Do not forget to put `propagate: false` to prevent the entire job to fail if your step fails.
+Where can I find the nightly builds execution script?
+> Go to [Jenkins > Server Deployment > Test Server Nightly Builds > Configure > Pipeline](https://jenkins.testingmachine.eu/job/Server%20Deployment/job/Test%20Server%20Nightly%20Builds/configure) 
+
+> NB: This script uses some Jenkins internals and is therefore not safe to be loaded from Github, hence we must
+> copy/paste the [source code](https://github.com/idm-suedtirol/server-deployment/blob/master/Jenkinsfile-NightlyBuilds) from our repository manually and use a simple `Pipeline script` with disabled 
+> `Groovy Sandbox`.
 
 
 Configure Jenkins
