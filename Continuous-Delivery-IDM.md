@@ -60,7 +60,9 @@ How can I add projects to our nightly builds system?
 > Enable all `Jobs` inside that view, that you want to have build during night.
 
 > NB: Make sure, that you choose build-able jobs, that is no folders or other abstract types. If you want to build
->     jobs of a folder, go there and create a new `List View` as explained above.
+>     jobs of a folder, go there and create a new `List View` as explained above. Alternatively, you can also 
+>     choose `Recurse in subfolders` and select jobs directly from a higher-level folder. Make sure, that you do
+>     not choose projects twice this way.
 
 Where can I find the nightly builds execution script?
 > Go to [Jenkins > Server Deployment > Test Server Nightly Builds > Configure > Pipeline](https://jenkins.testingmachine.eu/job/Server%20Deployment/job/Test%20Server%20Nightly%20Builds/configure) 
