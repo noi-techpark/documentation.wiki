@@ -31,5 +31,15 @@ _NB: SCRUM people use product backlog and sprint backlog, which correspond to ou
 
 [[Continuous Delivery IDM]]: How to configure Jenkins with GitHub, maven, Elastic Beanstalk, etc.
 
+## Guidelines
+
+### Geobank guidelines (by Chris)
+
+[[gb-1-platform]] (public): Part 1 - Geobank Platform Guidelines
+[[gb-1-platform]] (public): Part 2 - Geobank Database Programing Guidelines
+[[gb-1-platform]] (private): Part 3 - Geobank Status Quo
+
+
+
 
 
