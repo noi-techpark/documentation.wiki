@@ -36,7 +36,9 @@ _NB: SCRUM people use product backlog and sprint backlog, which correspond to ou
 ### Geobank guidelines (by Chris)
 
 [[gb-1-platform]] (public): Part 1 - Geobank Platform Guidelines
+
 [[gb-1-platform]] (public): Part 2 - Geobank Database Programing Guidelines
+
 [[gb-1-platform]] (private): Part 3 - Geobank Status Quo
 
 
