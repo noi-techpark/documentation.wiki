@@ -11,7 +11,25 @@ First milestone Hackathon in June
   - Common user/role manager usable for tourism and mobility APIs
   - Filters associated to roles to hide certain measurements from the view, i.e., (station, type, period)
   - Special user/role to see only open data sources from tourism
+* Broker v0.1 beta
+  - API to get data from the Google Spreadsheet filtered by tags
 * API for mobility data
+  - We need to define which web-services must be present
+  - For each chosen web-service:
+    - Implement CI and TA pipelines
+    - Implement some simple test cases to be used in pipelines
+    - Put it in production
+    - Document it
+    - Create tutorials for it specifically (or also generic for all of them together)
+    - Add documentation, data-source explanations and links to its swagger to the developer web page
+    - Add example prototypes (if any) that show its usage in action (screenshots?)
+* Prototypes used on the web page
+  - Make them open source (if not already)
+  - Add documentation and a screenshot eventually
+  - Implement their CI and TA pipelines 
+  - Put them in production
+  - Check if they work without authentication
+  - Make it clear that they are just a proof-of-concept (on web page or in a README)
 * API for tourism data
 * Create an initial web page for developers with API manuals, and access to all Swaggers running
 
@@ -49,7 +67,6 @@ Backlog without ordering
     - [x] it.bz.opendatahub.website.PD
 
 * Developer Website v0.1 beta
-* Broker v0.1 beta
 * Tourism Data APIs v0.1 beta
 * Mobility Data APIs v0.1 beta
 * GTFS
