@@ -12,9 +12,11 @@ Backlog without ordering
 ------------------------
 
 * Continuous Development Framework v0.1 beta
-  * Nightly builds scripts
-    - [x] for TEST server
-  * Continuous integration (CI), test-server archiving (TA) and production deployment (PD) scripts
+  * Server Deployment pipelines
+    - [x] Test server deployment
+    - [ ] Production server deployment
+    - [x] Nightly builds script for TEST server
+  * Continuous integration (CI), test-server archiving (TA) and production deployment (PD)
     - [x] it.bz.opendatahub.bigdataplatform.clients.CI  
     - [ ] it.bz.opendatahub.bigdataplatform.client.TA
     - [x] it.bz.opendatahub.bigdataplatform.core.CI
