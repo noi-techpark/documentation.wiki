@@ -7,15 +7,17 @@ First milestone Hackathon in June
 
 **Low-level goals**: 
 * Open as many closed-source data providers as possible, that is, get closed data as CC0 if possible
-* Implement authentication to hide non-open data sources
-  - Common user/role manager usable for tourism and mobility APIs
-  - Filters associated to roles to hide certain measurements from the view, i.e., (station, type, period)
-  - Special user/role to see only open data sources from tourism
+* Implement authentication to hide non-open data sources (two possibilities, first better if enough time left)
+  - Complex: Common user/role manager usable for tourism and mobility APIs
+  - Faster: User/role managed through SQL usable for mobility APIs only, Tourism gives just a special user/role for all hackers
 * Broker v0.1 beta
   - API to get data from the Google Spreadsheet filtered by tags
   - Jenkins: CI, TA and PD pipelines
-  - 
+  - Document it (internally and on the web page)
+  - Create a tutorial for it
+  - Returns data as JSON-LD (nearly done with Markus, hence feasible)
 * API for mobility data
+  - Authentication: Filters associated to roles to hide certain measurements from the view, i.e., (station, type, period)
   - We need to define which web-services must be present
   - For each chosen web-service:
     - Implement CI and TA pipelines
@@ -33,6 +35,7 @@ First milestone Hackathon in June
   - Check if they work without authentication
   - Make it clear that they are just a proof-of-concept (on web page or in a README)
 * API for tourism data
+  - Special user/role to see only open data sources from tourism
 * Create an initial web page for developers with API manuals, and access to all Swaggers running
 
 
