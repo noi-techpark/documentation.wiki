@@ -3,13 +3,25 @@ Goals until the end of 2018
 
 First milestone Hackathon in June
 ---------------------------------
+* API for tourism and mobility data
+* 
 
 
 
+Backlog without ordering
+------------------------
 
-Backlog without hierarchy or ordering
--------------------------------------
 * Continuous Development Framework v0.1 beta
+  * Continuous integration (CI) and test-server archiving (TA) scripts
+    - [x] it.bz.opendatahub.bigdataplatform.clients.CI  
+    - [ ] it.bz.opendatahub.bigdataplatform.client.TA
+    - [x] it.bz.opendatahub.bigdataplatform.core.CI
+    - [x] it.bz.opendatahub.bigdataplatform.core.TA
+    - [x] it.bz.opendatahub.bigdataplatform.datacollector.airquality.CI
+    - [x] it.bz.opendatahub.bigdataplatform.datacollector.airquality.TA
+    - [x] it.bz.opendatahub.bigdataplatform.datacollector.emobility.CI
+    - [x] it.bz.opendatahub.bigdataplatform.datacollector.emobility.TA
+
 * Developer Website v0.1 beta
 * Broker v0.1 beta
 * Tourism Data APIs v0.1 beta
