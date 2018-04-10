@@ -3,8 +3,8 @@ Goals until the end of 2018
 
 First milestone Hackathon in June
 ---------------------------------
-* API for tourism and mobility data
-* 
+* API for mobility data
+* API for tourism data
 
 
 
@@ -12,6 +12,8 @@ Backlog without ordering
 ------------------------
 
 * Continuous Development Framework v0.1 beta
+  * Nightly builds scripts
+    - [x] for TEST server
   * Continuous integration (CI) and test-server archiving (TA) scripts
     - [x] it.bz.opendatahub.bigdataplatform.clients.CI  
     - [ ] it.bz.opendatahub.bigdataplatform.client.TA
@@ -21,6 +23,16 @@ Backlog without ordering
     - [x] it.bz.opendatahub.bigdataplatform.datacollector.airquality.TA
     - [x] it.bz.opendatahub.bigdataplatform.datacollector.emobility.CI
     - [x] it.bz.opendatahub.bigdataplatform.datacollector.emobility.TA
+    - [x] it.bz.opendatahub.bigdataplatform.webservice.emobility.CI
+    - [x] it.bz.opendatahub.bigdataplatform.webservice.emobility.TA
+    - [x] com.idm-suedtirol.gewerbliche-liegenschaften.website.CI
+    - [x] com.idm-suedtirol.gewerbliche-liegenschaften.website.TA
+    - [ ] info.suedtirol.lp.website.CI
+    - [ ] info.suedtirol.lp.website.TA
+    - [ ] it.bz.mobility.analytics.webapp.CI
+    - [ ] it.bz.mobility.analytics.webapp.TA
+    - [x] it.bz.noi.today.CI
+    - [x] it.bz.noi.today.TA
 
 * Developer Website v0.1 beta
 * Broker v0.1 beta
