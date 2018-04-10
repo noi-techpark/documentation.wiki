@@ -14,7 +14,7 @@ Backlog without ordering
 * Continuous Development Framework v0.1 beta
   * Nightly builds scripts
     - [x] for TEST server
-  * Continuous integration (CI) and test-server archiving (TA) scripts
+  * Continuous integration (CI), test-server archiving (TA) and production deployment (PD) scripts
     - [x] it.bz.opendatahub.bigdataplatform.clients.CI  
     - [ ] it.bz.opendatahub.bigdataplatform.client.TA
     - [x] it.bz.opendatahub.bigdataplatform.core.CI
@@ -33,6 +33,9 @@ Backlog without ordering
     - [ ] it.bz.mobility.analytics.webapp.TA
     - [x] it.bz.noi.today.CI
     - [x] it.bz.noi.today.TA
+    - [ ] it.bz.opendatahub.website.CI
+    - [ ] it.bz.opendatahub.website.TA
+    - [x] it.bz.opendatahub.website.PD
 
 * Developer Website v0.1 beta
 * Broker v0.1 beta
