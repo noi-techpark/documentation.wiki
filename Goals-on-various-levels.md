@@ -13,6 +13,8 @@ First milestone Hackathon in June
   - Special user/role to see only open data sources from tourism
 * Broker v0.1 beta
   - API to get data from the Google Spreadsheet filtered by tags
+  - Jenkins: CI, TA and PD pipelines
+  - 
 * API for mobility data
   - We need to define which web-services must be present
   - For each chosen web-service:
