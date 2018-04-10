@@ -3,8 +3,17 @@ Goals until the end of 2018
 
 First milestone Hackathon in June
 ---------------------------------
+**High-level Goal**: Give hackers the possibility to play with the mobility and tourism API. Show them only open data without any need of authentication, that implies we need to hide restricted data sources from their view. Hackers need to have a low friction on learning how to use the APIs and how to create an initial application as fast as possible, hence we need tutorials, running showcases (prototypes as open source) and documentation. Finally, they should use a single point of entry to all data sources, the broker should therefore be at least up and running.
+
+**Low-level goals**: 
+* Open as many closed-source data providers as possible, that is, get closed data as CC0 if possible
+* Implement authentication to hide non-open data sources
+  - Common user/role manager usable for tourism and mobility APIs
+  - Filters associated to roles to hide certain measurements from the view, i.e., (station, type, period)
+  - Special user/role to see only open data sources from tourism
 * API for mobility data
 * API for tourism data
+* Create an initial web page for developers with API manuals, and access to all Swaggers running
 
 
 
@@ -44,7 +53,6 @@ Backlog without ordering
 * Tourism Data APIs v0.1 beta
 * Mobility Data APIs v0.1 beta
 * GTFS
-* Authentication 
 * 4-star linked data
 * AlpineBits API
 * GDPR Compliance Guideline v1.0
