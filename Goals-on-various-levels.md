@@ -1,6 +1,13 @@
 Goals until the end of 2018
 ===========================
 
+To all of us
+------------
+This is a work-in-progress page. That is, we need to update it accordingly during
+our work, or it will get deprecated soon. It should give us a more granular view on how we
+perform, and what should (and should not) be done in the next sprints. Please help to keep it
+up-to-date.
+
 End of June (First milestone for the Hackathon)
 -----------------------------------------------
 **High-level Goal**: Give hackers the possibility to play with the mobility and tourism API.
