@@ -9,6 +9,11 @@ perform, and what should (and should not) be done in the next sprints. Please he
 up-to-date. It is also important, that you read it to have a common understanding on our
 goals and please fix wrong items ASAP. Thanks! :-)
 
+End of April
+------------
+- Air quality data collector
+
+
 End of June (First milestone for the Hackathon)
 -----------------------------------------------
 **High-level Goal**: Give hackers the possibility to play with the mobility and tourism API.
@@ -121,7 +126,6 @@ Backlog without ordering
   - Authentication provider
 - APIv2 used at HackTheAlps Hackathon (September)
 - API exposes data as JSON-LD (July)
-- Air quality data collector
 - NOI today display
 - GTFS
   - Document to understand issues and to define who is responsible for them exactly
