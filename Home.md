@@ -1,4 +1,4 @@
-# Welcome to the doc-howto wiki!
+# Welcome to our Documentation Wiki!
 
 ## Organizational
 
