@@ -52,7 +52,14 @@ least up and running.
     - Special user/role to see only open data sources from tourism
     - Anything else?
 
+**TO DO to complete this chapter**
 
+- Define a list of services that can be used during the Hackathon
+- Define a list of services that must have tutorials
+- Define a list of services that should be open-data until the Hackathon
+- Define a list of prototypes that should be present on the developer website
+- Add/remove (low priority) markers
+- Answer questions mentioned above
 
 Backlog without ordering
 ------------------------
