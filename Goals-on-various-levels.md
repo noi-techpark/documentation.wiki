@@ -20,7 +20,7 @@ should use a single point of entry to all data sources, the broker should theref
 least up and running.
 
 **Low-level goals**:
-- Developer website v0.1
+- Developer website v0.1 (April and May)
   - Create an initial web page for developers with a list of available services and access to their Swaggers
   - API doc and tutorial published on developer website
     - What should be on the first version?
@@ -33,7 +33,7 @@ least up and running.
     - Put them in production
     - Check if they work without authentication
     - Make it clear that they are just a proof-of-concept (on web page or in a README)
-- Open as many closed-source data providers as possible, that is, get closed data as CC0 if possible (managers job)
+- Open as many closed-source data providers as possible, that is, get closed data as CC0 if possible
   - See https://docs.google.com/spreadsheets/d/16Bok6Vd_PsRRZF1E_WR-uk2Y2Q1nZIlpTfOuu5Rvl4c for a list
 - API v0.1 (as we had it on the whiteboard)
   - Implement authentication to hide non-open data sources
@@ -61,7 +61,7 @@ least up and running.
 
 **Nice-to-have goals**:
 - Jenkins: Production server pipeline for deployment (PD) for web-services and big-data-platform core modul
-- Broker: Returns data as JSON-LD (nearly done with Markus, hence feasible)
+- Broker: Returns data as JSON-LD (initial work done with Markus, hence feasible)
 - Authentication: Common user/role manager usable for tourism and mobility APIs (Backend)
 - Authentication: Common user/role manager usable for tourism and mobility APIs (GUI)
 
@@ -105,14 +105,55 @@ Backlog without ordering
     - [ ] it.bz.opendatahub.website.CI
     - [ ] it.bz.opendatahub.website.TA
     - [x] it.bz.opendatahub.website.PD
+    - ...many missing here... we need to create a full list of services
 
+- Continuous delivery
+  - Secure Jenkins to make it accessible from outside IDM
+  - Jenkins scripts to setup third party applications as Pimcore plugins on AWS with docker
+  - Jenkins scripts to setup third party applications as Android app
+  - Jenkins scripts to setup third party applications as iOS app
+- Testing framework
+- Landing pages
+  - Pimcore Architecture on AWS with docker
+- Authentication
+  - Common roles that support CRUD specifications
+  - GDPR compliant user management also for personal data
+  - Authentication provider
+- APIv2 used at HackTheAlps Hackathon (September)
+- API exposes data as JSON-LD (July)
 - Air quality data collector
 - NOI today display
 - GTFS
+  - Document to understand issues and to define who is responsible for them exactly
 - 4-star linked data
-- AlpineBits API
+- AlpineBits certified server (October) ::: What is the difference with AlpineBits API?
 - GDPR Compliance Guideline v1.0
 - License & SLA Policy v1.0
 - Data Privacy Management Policy v0.1 beta
 - Cyber Security & Impact Assessment Policy v0.1 beta
 - Software Architecture Guideline v0.1 beta
+- File sharing like Nextcloud
+- Keepass for keys and passwords
+- Peter suggests: Monitoring framework (to understand what is up and running, and where we have problems)
+
+
+
+
+
+
+Goals until the end of 2019
+===========================
+
+Backlog without ordering
+------------------------
+- Software architecture to store raw data before integrating it into the ODH measurements (NoSQL or PG-to-PG)
+- AlpineBits API v0.1 beta
+- Knowledge Graph POC v0.1 beta
+- Amazon Alexa POC v0.1 beta
+- Culture Data APIs v0.1 beta
+- (must be done 2018) Authentication APIs v0.1 beta
+- Datasets & Data Format Study v0.1 beta
+- CMS v0.1 beta == Digitalprojekt Südtirol ???
+- Chatbot POC v0.1 beta
+- Google Home POC v0.1 beta
+- AI POC v0.1 beta
