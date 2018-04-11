@@ -28,7 +28,7 @@ least up and running.
     - Define a list of chosen services that must be present until June
   - Prototypes used on the web page
     - Make them open source (if not already)
-    - (low priority) Add documentation and a screenshot eventually
+    - (low priority) Add a short description and a screenshot
     - (low priority) Implement their CI and TA pipelines
     - Put them in production
     - Check if they work without authentication
@@ -36,17 +36,16 @@ least up and running.
 - Open as many closed-source data providers as possible, that is, get closed data as CC0 if possible (managers job)
   - See https://docs.google.com/spreadsheets/d/16Bok6Vd_PsRRZF1E_WR-uk2Y2Q1nZIlpTfOuu5Rvl4c for a list
 - API v0.1 (as we had it on the whiteboard)
-  - Implement authentication to hide non-open data sources (two possibilities, first better if enough time left)
-    - Complex: Common user/role manager usable for tourism and mobility APIs
-    - Faster: User/role managed through SQL usable for mobility APIs only, Tourism gives just a special user/role for all hackers
+  - Implement authentication to hide non-open data sources
+    - User/role managed through SQL usable for mobility APIs only
+      - Filters associated to roles to hide certain measurements from the view, i.e., (station, type, period)
+    - Tourism gives just a special user/role for all hackers
   - Broker v0.1 beta
     - API to get data from the Google Spreadsheet filtered by tags
-    - Jenkins: CI, TA and PD pipelines
+    - Jenkins: CI and TA pipelines
     - Document it (internally and on the web page)
     - Create a tutorial for it
-    - (low priority) Returns data as JSON-LD (nearly done with Markus, hence feasible)
   - Mobility Data APIs v0.1 beta
-    - Authentication: Filters associated to roles to hide certain measurements from the view, i.e., (station, type, period)
     - We need to define which web-services must be present
     - For each chosen web-service:
       - Implement CI and TA pipelines
@@ -59,6 +58,13 @@ least up and running.
   - Tourism Data APIs v0.1 beta
     - Special user/role to see only open data sources from tourism
     - Anything else?
+
+**Nice-to-have goals**:
+- Jenkins: Production server pipeline for deployment (PD) for web-services and big-data-platform core modul
+- Broker: Returns data as JSON-LD (nearly done with Markus, hence feasible)
+- Authentication: Common user/role manager usable for tourism and mobility APIs (Backend)
+- Authentication: Common user/role manager usable for tourism and mobility APIs (GUI)
+
 
 **TO DO to complete this chapter**
 
@@ -100,6 +106,8 @@ Backlog without ordering
     - [ ] it.bz.opendatahub.website.TA
     - [x] it.bz.opendatahub.website.PD
 
+- Air quality data collector
+- NOI today display
 - GTFS
 - 4-star linked data
 - AlpineBits API
