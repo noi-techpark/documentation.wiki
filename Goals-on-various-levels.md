@@ -7,7 +7,7 @@ This is a work-in-progress page. That is, we need to update it accordingly durin
 our work, or it will get deprecated soon. It should give us a more granular view on how we
 perform, and what should (and should not) be done in the next sprints. Please help to keep it
 up-to-date. It is also important, that you read it to have a common understanding on our
-goals and please fix wrong items ASAP. Thanks and happy hacking! :-)
+goals and please fix wrong items ASAP. Thanks! :-)
 
 End of June (First milestone for the Hackathon)
 -----------------------------------------------
