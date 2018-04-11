@@ -3,11 +3,12 @@ Goals until the end of 2018
 
 To all of us
 ------------
-This is a work-in-progress page. That is, we need to update it accordingly during
-our work, or it will get deprecated soon. It should give us a more granular view on how we
-perform, and what should (and should not) be done in the next sprints. Please help to keep it
-up-to-date. It is also important, that you read it to have a common understanding on our
-goals and please fix wrong items ASAP. Thanks! :-)
+This is a work-in-progress page. That is, we need to update it 
+accordingly during our work, or it will get deprecated soon. It should 
+give us a more granular view on how we perform, and what should (and 
+should not) be done in the next sprints. Please help to keep it 
+up-to-date. It is also important, that you read it to have a common 
+understanding on our goals and please fix wrong items ASAP. Thanks! :-)
 
 End of April
 ------------
@@ -16,18 +17,24 @@ End of April
 
 End of June (First milestone for the Hackathon)
 -----------------------------------------------
-**High-level Goal**: Give hackers the possibility to play with the mobility and tourism API.
-Show them only open data without any need of authentication, that implies we need to hide
-restricted data sources from their view. Hackers need to have a low friction on learning how
-to use the APIs and how to create an initial application as fast as possible, hence we need
-tutorials, running showcases (prototypes as open source) and documentation. Finally, they
-should use a single point of entry to all data sources, the broker should therefore be at
-least up and running.
 
-**Low-level goals**:
+**High-level Goal**
+
+Give hackers the possibility to play with the mobility and tourism API. 
+Show them only open data without any need of authentication, that 
+implies we need to hide restricted data sources from their view. 
+Hackers need to have a low friction on learning how to use the APIs and 
+how to create an initial application as fast as possible, hence we need 
+tutorials, running showcases (prototypes as open source) and 
+documentation. Finally, they should use a single point of entry to all 
+data sources, the broker should therefore be at least up and running.
+
+**Low-level goals**
+
 - Developer website v0.1 (April and May)
-  - Create an initial web page for developers with a list of available services and access to their Swaggers
-  - API doc and tutorial published on developer website
+  - Create an initial web page for developers with a list of available 
+    services and access to their Swaggers - API doc and tutorial 
+    published on developer website
     - What should be on the first version?
     - Which tutorials exactly?
     - Define a list of chosen services that must be present until June
@@ -64,7 +71,8 @@ least up and running.
     - Special user/role to see only open data sources from tourism
     - Anything else?
 
-**Nice-to-have goals**:
+**Nice-to-have goals**
+
 - Jenkins: Production server pipeline for deployment (PD) for web-services and big-data-platform core modul
 - Broker: Returns data as JSON-LD (initial work done with Markus, hence feasible)
 - Authentication: Common user/role manager usable for tourism and mobility APIs (Backend)
