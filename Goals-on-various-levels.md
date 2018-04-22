@@ -13,6 +13,12 @@ understanding on our goals and please fix wrong items ASAP. Thanks! :-)
 End of April
 ------------
 - Air quality data collector
+- GTFS roadmap
+
+End of May
+------------
+- A22 data collector
+- Air quality data collector extended with open data services
 
 
 End of June (First milestone for the Hackathon)
