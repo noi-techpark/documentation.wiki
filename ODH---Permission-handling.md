@@ -16,12 +16,8 @@ _Please note: Only API methods regarding measurements are restricted. Methods re
 ```
    INSERT INTO bdprules(role_id, station_id, type_id, period) VALUES (
       (SELECT id FROM bdprole WHERE name = 'ROLE_GUEST'),
-      (SELECT s.id FROM measurement m, station s, type t 
-          WHERE station_id = s.id AND type_id = t.id AND stationtype = 'Meteostation' 
-          AND cname = 'atmospheric-pressure'), 
-      (SELECT t.id FROM measurement m, station s, type t 
-          WHERE station_id = s.id AND type_id = t.id AND stationtype = 'Meteostation' 
-          AND cname = 'atmospheric-pressure'), 
+      (SELECT id FROM station WHERE stationtype = 'Meteostation'), 
+      (SELECT id FROM type WHERE cname = 'atmospheric-pressure'), 
       null
    );
 ```
