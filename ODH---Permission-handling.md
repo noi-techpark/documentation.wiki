@@ -48,4 +48,4 @@ Rule information:
 
     SELECT * FROM bdppermissions;
 
-> This query, shows you the permissions view, which is a flattened representation you all rules.
+> This query, shows you the permissions view, which is a flattened representation of all rules.
