@@ -1,5 +1,34 @@
 This page explains how to add users and roles, and to define which data can be seen as open data, and what is closed.
 
+_Please note: Only API methods regarding measurements are restricted. Methods regarding stations and types are considered open-data due to their meta-data character, i.e., `get-station`, `get-station-details`, or `get-data-types` always expose all data._
+
+**Make things open data!**
+
+```
+   INSERT INTO bdprules(role_id, station_id, type_id, period) VALUES (
+      (SELECT id FROM bdprole WHERE name = 'ROLE_GUEST'),
+      (SELECT id FROM station WHERE stationcode = 'station xyz'), 
+      null, 
+      null
+   );
+```
+... or a more complex example, which makes atmospheric pressure measurements of all meteorological stations open-data...
+```
+   INSERT INTO bdprules(role_id, station_id, type_id, period) VALUES (
+      (SELECT id FROM bdprole WHERE name = 'ROLE_GUEST'),
+      (SELECT s.id FROM measurement m, station s, type t 
+          WHERE station_id = s.id AND type_id = t.id AND stationtype = 'Meteostation' 
+          AND cname = 'atmospheric-pressure'), 
+      (SELECT t.id FROM measurement m, station s, type t 
+          WHERE station_id = s.id AND type_id = t.id AND stationtype = 'Meteostation' 
+          AND cname = 'atmospheric-pressure'), 
+      null
+   );
+```
+
+
+> `ROLE_GUEST` contains all open-data sources, just add rules for that role and you will open it without the need of authentication through tokens, or username/password.
+
 **How to add a new user?**
 
     INSERT INTO bdpuser(email, password) VALUES ('this_is_my@ema.il', 'top-S3CR3T');
