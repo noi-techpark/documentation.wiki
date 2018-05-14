@@ -36,4 +36,9 @@ This page explains how to add users and roles, and to define which data can be s
       null
    );
 ```
+
 > This means, `Role A` can see any `(type,period)` combination for `station xyz`.
+
+Rule information:
+- If you define new filter rules for parents, all children automatically inherit them.
+- `(station, type, period)` is a hierarchical triple, that is, if you open `station` to all (`= NULL`), `type` and `period` are no longer considered.
