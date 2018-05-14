@@ -11,7 +11,8 @@ This page explains how to add users and roles, and to define which data can be s
 **How to add a new role?**
 
     INSERT INTO bdprole(name) VALUES ('Role A');
-    INSERT INTO bdprole(name, parent_id) VALUES ('Role B', (select id from bdprole where name = 'ROLE_GUEST'));
+    INSERT INTO bdprole(name, parent_id) 
+        VALUES ('Role B', (select id from bdprole where name = 'ROLE_GUEST'));
 
 > Make sure that you define at least parent as `ROLE_GUEST` (which is always present and allows access to all open data sources); `ROLE_ADMIN` is another default, but it sees all data.
 >> `Role A` cannot see anything at the moment, whereas `Role B` inherits everything from `ROLE_GUEST`.
