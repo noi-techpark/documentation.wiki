@@ -42,3 +42,9 @@ This page explains how to add users and roles, and to define which data can be s
 Rule information:
 - If you define new filter rules for parents, all children automatically inherit them.
 - `(station, type, period)` is a hierarchical triple, that is, if you open `station` to all (`= NULL`), `type` and `period` are no longer considered.
+
+**How to debug my rules?**
+
+    SELECT * FROM bdppermissions;
+
+> This query, shows you the permissions view, which is a flattened representation you all rules.
