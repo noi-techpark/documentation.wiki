@@ -97,7 +97,7 @@ data sources, the broker should therefore be at least up and running.
 Backlog without ordering
 ------------------------
 
-- [[Continuous Development Framework]] v0.1 beta
+- [[Goals on various levels - Continuous Development Framework]] v0.1 beta
 - Continuous delivery
   - Secure Jenkins to make it accessible from outside IDM
   - Jenkins scripts to setup third party applications as Pimcore plugins on AWS with docker
