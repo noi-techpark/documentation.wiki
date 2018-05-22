@@ -12,8 +12,8 @@ understanding on our goals and please fix wrong items ASAP. Thanks! :-)
 
 End of April
 ------------
-- Air quality data collector
-- GTFS roadmap
+- [DONE] Air quality data collector
+- [DONE] GTFS roadmap
 
 End of May
 ------------
@@ -55,7 +55,7 @@ data sources, the broker should therefore be at least up and running.
   - See https://docs.google.com/spreadsheets/d/16Bok6Vd_PsRRZF1E_WR-uk2Y2Q1nZIlpTfOuu5Rvl4c for a list
 - API v0.1 (as we had it on the whiteboard)
   - Implement authentication to hide non-open data sources
-    - User/role managed through SQL usable for mobility APIs only
+    - [DONE ON TESTING] User/role managed through SQL usable for mobility APIs only
       - Filters associated to roles to hide certain measurements from the view, i.e., (station, type, period)
     - Tourism gives just a special user/role for all hackers
   - Broker v0.1 beta
@@ -97,35 +97,7 @@ data sources, the broker should therefore be at least up and running.
 Backlog without ordering
 ------------------------
 
-- Continuous Development Framework v0.1 beta
-  - Server Deployment pipelines
-    - [x] Test server deployment
-    - [ ] Production server deployment
-    - [x] Nightly builds script for TEST server
-  - Continuous integration (CI), test-server archiving (TA) and production deployment (PD)
-    - [x] it.bz.opendatahub.bigdataplatform.clients.CI
-    - [ ] it.bz.opendatahub.bigdataplatform.client.TA
-    - [x] it.bz.opendatahub.bigdataplatform.core.CI
-    - [x] it.bz.opendatahub.bigdataplatform.core.TA
-    - [x] it.bz.opendatahub.bigdataplatform.datacollector.airquality.CI
-    - [x] it.bz.opendatahub.bigdataplatform.datacollector.airquality.TA
-    - [x] it.bz.opendatahub.bigdataplatform.datacollector.emobility.CI
-    - [x] it.bz.opendatahub.bigdataplatform.datacollector.emobility.TA
-    - [x] it.bz.opendatahub.bigdataplatform.webservice.emobility.CI
-    - [x] it.bz.opendatahub.bigdataplatform.webservice.emobility.TA
-    - [x] com.idm-suedtirol.gewerbliche-liegenschaften.website.CI
-    - [x] com.idm-suedtirol.gewerbliche-liegenschaften.website.TA
-    - [ ] info.suedtirol.lp.website.CI
-    - [ ] info.suedtirol.lp.website.TA
-    - [ ] it.bz.mobility.analytics.webapp.CI
-    - [ ] it.bz.mobility.analytics.webapp.TA
-    - [x] it.bz.noi.today.CI
-    - [x] it.bz.noi.today.TA
-    - [ ] it.bz.opendatahub.website.CI
-    - [ ] it.bz.opendatahub.website.TA
-    - [x] it.bz.opendatahub.website.PD
-    - ...many missing here... we need to create a full list of services
-
+- [[Continuous Development Framework]] v0.1 beta
 - Continuous delivery
   - Secure Jenkins to make it accessible from outside IDM
   - Jenkins scripts to setup third party applications as Pimcore plugins on AWS with docker
