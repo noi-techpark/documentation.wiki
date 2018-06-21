@@ -41,8 +41,17 @@ data sources, the broker should therefore be at least up and running.
   - Create an initial web page for developers with a list of available 
     services and access to their Swaggers - API doc and tutorial 
     published on developer website
-    - What should be on the first version?
-    - Which tutorials exactly?
+    - What should be on the first version? -- the 'first' version available by the end of June will contain:
+      - [] ODH project overview w/ domains and API
+      - [] Tutorial that explains how to access data through the API
+      - [] "how to contribute" pages for users, App developers and Core Hacker
+      - [] Tutorial for a Core Hacker to set up a workstation and develop for ODH
+      - [] ODH and Big Data Platform architecture 
+
+    - Which tutorials exactly? 
+      - [] Basic tutorial for data access through APIs (via curl, HTTPS)
+      - [] Tutorial for Core Hackers
+      - [] Tutorial to use authentication
     - Define a list of chosen services that must be present until June
   - Prototypes used on the web page
     - Make them open source (if not already)
