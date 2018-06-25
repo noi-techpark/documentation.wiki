@@ -6,7 +6,7 @@ _Please note: Only API methods regarding measurements are restricted. Methods re
 
 ```
    INSERT INTO bdprules(role_id, station_id, type_id, period) VALUES (
-      (SELECT id FROM bdprole WHERE name = 'ROLE_GUEST'),
+      (SELECT id FROM bdprole WHERE name = 'GUEST'),
       (SELECT id FROM station WHERE stationcode = 'station xyz'), 
       null, 
       null
@@ -15,7 +15,7 @@ _Please note: Only API methods regarding measurements are restricted. Methods re
 ... or a more complex example, which makes atmospheric pressure measurements of all meteorological stations open-data...
 ```
    INSERT INTO bdprules(role_id, station_id, type_id, period) VALUES (
-      (SELECT id FROM bdprole WHERE name = 'ROLE_GUEST'),
+      (SELECT id FROM bdprole WHERE name = 'GUEST'),
       (SELECT id FROM station WHERE stationtype = 'Meteostation'), 
       (SELECT id FROM type WHERE cname = 'atmospheric-pressure'), 
       null
@@ -23,7 +23,7 @@ _Please note: Only API methods regarding measurements are restricted. Methods re
 ```
 
 
-> `ROLE_GUEST` contains all open-data sources, just add rules for that role and you will open it without the need of authentication through tokens, or username/password.
+> `GUEST` contains all open-data sources, just add rules for that role and you will open it without the need of authentication through tokens, or username/password.
 
 **How to add a new user?**
 
@@ -37,10 +37,10 @@ _Please note: Only API methods regarding measurements are restricted. Methods re
 
     INSERT INTO bdprole(name) VALUES ('Role A');
     INSERT INTO bdprole(name, parent_id) 
-        VALUES ('Role B', (select id from bdprole where name = 'ROLE_GUEST'));
+        VALUES ('Role B', (select id from bdprole where name = 'GUEST'));
 
-> Make sure that you define at least parent as `ROLE_GUEST` (which is always present and allows access to all open data sources); `ROLE_ADMIN` is another default, but it sees all data.
->> `Role A` cannot see anything at the moment, whereas `Role B` inherits everything from `ROLE_GUEST`.
+> Make sure that you define at least parent as `GUEST` (which is always present and allows access to all open data sources); `ADMIN` is another default, but it sees all data.
+>> `Role A` cannot see anything at the moment, whereas `Role B` inherits everything from `GUEST`.
 
 **How to combine a role with users?**
 
