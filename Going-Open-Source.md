@@ -1,6 +1,7 @@
 # Going Open Source
 This article describes what you should do if you want to open a repository as free software.
-NB: Currently only tested for Java/Maven projects.
+
+NB: Currently only tested for Java/Maven projects with a plugin called [license-maven-plugin](http://code.mycila.com/license-maven-plugin).
 
 * Add a LICENSE folder (uppercase) to the repository's root folder
 * Add a license you like to that folder in plain text (ex., GPLv3)
