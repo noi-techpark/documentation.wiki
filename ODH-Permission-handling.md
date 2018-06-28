@@ -1,3 +1,11 @@
+
+***
+***
+**THIS PAGE IS DEPRECATED: SEE [FLIGHT RULES](https://github.com/idm-suedtirol/documentation/blob/master/FLIGHTRULES.md) INSTEAD.**
+***
+***
+
+
 This page explains how to add users and roles, and to define which data can be seen as open data, and what is closed.
 
 _Please note: Only API methods regarding measurements are restricted. Methods regarding stations and types are considered open-data due to their meta-data character, i.e., `get-station`, `get-station-details`, or `get-data-types` always expose all data._
@@ -74,3 +82,4 @@ Rule information:
     SELECT * FROM bdppermissions;
 
 > This query, shows you the permissions view, which is a flattened representation of all rules.
+***
