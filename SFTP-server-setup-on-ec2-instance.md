@@ -47,9 +47,10 @@ ForceCommand internal-sftp
 ```
 chown -R chuck:sftponly /home/chuck/
 ```
-- Also do not forget to set root as owner of that home dir
+- Also do not forget to set root as owner of that home dir and set correct access rights, so group can access
 ```
 chown root:sftponly /home/chuck/
+chmod 750 /home/chuck
 ```
 - try to login to your server via sftp
 	'sftp chuck@maserver.amazonaws.com'
