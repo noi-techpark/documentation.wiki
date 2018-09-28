@@ -42,10 +42,14 @@ ForceCommand internal-sftp
 
 	`/etc/init.d/sshd restart`
 
-- by changing permissions of your new chucks home folder, he should be chrooted there
+- by changing permissions of your new chucks home folder and contentents, he should be chrooted there
 
 ```
-chown chuck:sftponly /home/chuck/
+chown -R chuck:sftponly /home/chuck/
+```
+- Also do not forget to set root as owner of that home dir
+```
+chown root:sftponly /home/chuck/
 ```
 - try to login to your server via sftp
 	'sftp chuck@maserver.amazonaws.com'
