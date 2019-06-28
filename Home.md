@@ -2,6 +2,7 @@
 
 ## Organizational
 
+* [[Project Documentation Rules]] 
 * [[Goals on various levels]] 
 * [[Definition of Done]] Brainstorming: General guidelines to make transitions between _Testing_ and _Done_ easier
 * [[Kanban - Agile development| Kanban---Agile-development]] What we decide about our agile development with KANBAN
