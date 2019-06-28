@@ -14,6 +14,16 @@ In the description of every project on Github, the following data has to be incl
 * Link to the project website
 * Link(s) to the folder(s) to store and find all project documents
 * Link(s) to repository(ies)
+* Link(s) to communication channel(s) (RIOT, ...)
+* Link(s) to tool(s) (Jenkins, ...)
+
+# Project Folder
+
+
+
+## Sub-folder Structure
+
+* Meetings
 
 
 
