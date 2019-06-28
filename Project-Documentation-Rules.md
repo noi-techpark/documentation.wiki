@@ -19,11 +19,15 @@ In the description of every project on Github, the following data has to be incl
 
 # Project Folder
 
+Every project needs a shared folder, where all documents (technical docs, PDFs, presentations, ...) are stored and shared with the project team. The folder has also be shared with all members of the Tech-Transfer Unit Digital.
 
+For naming folders and files we should use PascalCase, English, no spaces. For filenames we should use the following format:
+
+> yyyymmdd-FileName.extension 
 
 ## Sub-folder Structure
 
-* Meetings
+* /Meetings/ (includes a single file per meeting, someone attended to)
 
 
 
