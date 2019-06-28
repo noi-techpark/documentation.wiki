@@ -33,5 +33,7 @@ For naming folders and files we should use PascalCase, English, no spaces. For f
 
 All tasks/user stories for internal team members and external service providers have to be managed in the GitHub project Kanban. This will ensure, that every Tech-Transfer Unit Digital team member has access to all status information whenever needed.
 
+## We plan project deliverable deadlines using milestones
 
+We assign user stories/issues to milestones to define the deadlines for these issues.
 
