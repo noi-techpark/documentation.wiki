@@ -34,15 +34,30 @@ A [guide for astronauts](https://www.jsc.nasa.gov/news/columbia/fr_generic.pdf) 
 &mdash; Chris Hadfield, *An Astronaut's Guide to Life*.
 
 -----------
-
-### I want to publish contents on a social media channel of NOI
+### NOI collaborator
+#### I want to publish contents on a social media channel of NOI
 Write an email to communication@noi.bz.it where you specify on which resource, for what accounts and for what tasks you need access e.g.:
 - I need access for the address m.mustermann@noi.bz.it on the apple account to see anlytics data
 - our interns a.pippo@gmail.com and b.franco@hello.com need access on our youtube channel to release new videos
 
 You **must** use personal accounts, and if possible you **should** use @noi.bz.it addresses.
 
-### I want an external company to publish through our google account
+#### I want an external company to publish through our google account
 1. Request an email address associated with a google account(can also be generic)
 2. As soon as you have the information, send an email to communication@noi.bz.it with the email address and the needed permission
 
+### NOI Access Manager
+
+#### I want to use/manage a new google service
+1. Login with the google account communication@noi.bz.it
+2. Enable the service following the guidelines
+3. Allow all current access manager to have full access on the service and the user management
+
+#### I want to grant access to the NOI youtube channel
+1. Go to https://youtube.com, login with you manager account
+2. Switch the account by clicking on **avatar logo -> Switch Account -> NOI Techpark**
+3. Click on the NOI avatar logo and choose **Settings**
+4. Click on **add/remove administrator -> Manage permissions**
+5. Add new users as administrators to allow them to post new videos
+6. Added user will get an email where he/she will need to confirm
+For more informations read https://support.google.com/youtube/answer/4628007?hl=en
