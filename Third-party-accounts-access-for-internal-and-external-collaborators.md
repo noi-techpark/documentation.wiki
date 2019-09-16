@@ -61,3 +61,17 @@ You **must** use personal accounts, and if possible you **should** use @noi.bz.i
 5. Add new users as administrators to allow them to post new videos
 6. Added user will get an email where he/she will need to confirm
 For more informations read https://support.google.com/youtube/answer/4628007?hl=en
+
+#### I want to create a new root account for a new service (e.g. a new Vimeo Business account for NOI's video clips)
+1. Create the account using credentials you will be able to share
+2. Put the account credentials in the shared keepass file stored on the network share
+3. Update third party accounts list
+
+#### I want to remove an ex-NOI collaborator from the access managers
+1. change password of keepass file
+2. change passwords of root accounts
+3. Send an encrypted email (in outlook choose encrypt) with the new keepass password to all root account manager
+
+## Open questions
+- Where can we publish guidelines/flightrules for NOI user?
+- Where should we store root credentials?
