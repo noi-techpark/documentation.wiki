@@ -34,6 +34,7 @@ A [guide for astronauts](https://www.jsc.nasa.gov/news/columbia/fr_generic.pdf) 
 &mdash; Chris Hadfield, *An Astronaut's Guide to Life*.
 
 -----------
+
 ### NOI collaborator
 #### I want to publish contents on a social media channel of NOI
 Write an email to communication@noi.bz.it where you specify on which resource, for what accounts and for what tasks you need access e.g.:
@@ -45,6 +46,13 @@ You **must** use personal accounts, and if possible you **should** use @noi.bz.i
 #### I want an external company to publish through our google account
 1. Request an email address associated with a google account(can also be generic)
 2. As soon as you have the information, send an email to communication@noi.bz.it with the email address and the needed permission
+
+#### I want to publish contents through a channel which NOI is not supporting yet
+1. Write an email to communication@noi.bz.it explaining:
+ - what is your usecase?
+ - who is your target audience?
+ - why do you requirements do not fit with the currently available social media channels
+2. the communication department will answer you within 24h
 
 ### NOI Access Manager
 
@@ -64,8 +72,9 @@ For more informations read https://support.google.com/youtube/answer/4628007?hl=
 
 #### I want to create a new root account for a new service (e.g. a new Vimeo Business account for NOI's video clips)
 1. Create the account using credentials you will be able to share
-2. Put the account credentials in the shared keepass file stored on the network share
-3. Update third party accounts list
+2. Invite all access manager as root users to the new service
+3. Put the account credentials in the shared keepass file stored on the network share
+4. Update third party accounts list
 
 #### I want to remove an ex-NOI collaborator from the access managers
 1. change password of keepass file
