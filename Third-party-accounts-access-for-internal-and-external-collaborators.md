@@ -49,9 +49,9 @@ You **must** use personal accounts, and if possible you **should** use @noi.bz.i
 
 #### I want to publish contents through a channel which NOI is not supporting yet
 1. Write an email to communication@noi.bz.it explaining:
- - what is your usecase?
- - who is your target audience?
- - why do you requirements do not fit with the currently available social media channels
+ - what your usecase is
+ - who your target audience is
+ - why do your requirements do not fit with the currently available channels
 2. the communication department will answer you within 24h
 
 ### NOI Access Manager
