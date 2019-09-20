@@ -12,11 +12,10 @@
 1. E-Mail goes to communication@noi.bz.it
 2. Communication decides if access is granted or not
 3. Communication can handle access management or if in doubt forward the request to other access manager. The current access manager are:
-- p.bertolla@noi.bz.it
-- p.ohnewein@noi.bz.it
-- a.demez@noi.bz.it
-- b.glatt@noi.bz.it
-
+    - p.bertolla@noi.bz.it
+    - p.ohnewein@noi.bz.it
+    - a.demez@noi.bz.it
+    - b.glatt@noi.bz.it
 4. Access manager informs requester as soon as he's finished
 
 ## Flightrules
@@ -48,10 +47,10 @@ You **must** use personal accounts, and if possible you **should** use @noi.bz.i
 2. As soon as you have the information, send an email to communication@noi.bz.it with the email address and the needed permission
 
 #### I want to publish contents through a channel which NOI is not supporting yet
-1. Write an email to communication@noi.bz.it explaining:
- - what your usecase is
- - who your target audience is
- - why do your requirements do not fit with the currently available channels
+1. Write an email to communication@noi.bz.it explaining
+    - what your usecase is
+    - who your target audience is
+    - why do your requirements do not fit with the currently available channels
 2. the communication department will answer you within 24h
 
 ### NOI Access Manager
@@ -80,7 +79,3 @@ For more informations read https://support.google.com/youtube/answer/4628007?hl=
 1. change password of keepass file
 2. change passwords of root accounts
 3. Send an encrypted email (in outlook choose encrypt) with the new keepass password to all root account manager
-
-## Open questions
-- Where can we publish guidelines/flightrules for NOI user?
-- Where should we store root credentials?
